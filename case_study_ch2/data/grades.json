@@ -1,0 +1,4318 @@
+{
+  "students": [
+    {
+      "mssv": "SV001",
+      "name": "Nguyễn Thị Ánh",
+      "faculty": "Công nghệ thông tin",
+      "gpa": 3.62,
+      "subjects": [
+        {
+          "course": "Mạng máy tính",
+          "credits": 3,
+          "grade": 8.7,
+          "semester": "2025-1"
+        },
+        {
+          "course": "Lập trình Python",
+          "credits": 4,
+          "grade": 9.1,
+          "semester": "2025-1"
+        },
+        {
+          "course": "Cơ sở dữ liệu",
+          "credits": 3,
+          "grade": 8.4,
+          "semester": "2025-2"
+        }
+      ]
+    },
+    {
+      "mssv": "SV002",
+      "name": "Trần Văn Bình",
+      "faculty": "Điện - Điện tử",
+      "gpa": 3.18,
+      "subjects": [
+        {
+          "course": "Toán rời rạc",
+          "credits": 3,
+          "grade": 7.8,
+          "semester": "2025-1"
+        },
+        {
+          "course": "Mạch điện",
+          "credits": 4,
+          "grade": 8.2,
+          "semester": "2025-2"
+        }
+      ]
+    },
+    {
+      "mssv": "SV003",
+      "name": "Lê Thị Hương",
+      "faculty": "Kinh tế",
+      "gpa": 3.85,
+      "subjects": [
+        {
+          "course": "Kinh tế vi mô",
+          "credits": 3,
+          "grade": 9.4,
+          "semester": "2025-1"
+        },
+        {
+          "course": "Thống kê ứng dụng",
+          "credits": 3,
+          "grade": 9.0,
+          "semester": "2025-2"
+        }
+      ]
+    },
+    {
+      "mssv": "SV004",
+      "name": "Phạm Quốc Dũng",
+      "faculty": "Công nghệ thông tin",
+      "gpa": 2.94,
+      "subjects": [
+        {
+          "course": "Hệ điều hành",
+          "credits": 3,
+          "grade": 7.2,
+          "semester": "2025-1"
+        },
+        {
+          "course": "An toàn thông tin",
+          "credits": 3,
+          "grade": 8.0,
+          "semester": "2025-2"
+        }
+      ]
+    },
+    {
+      "mssv": "SV005",
+      "name": "Đỗ Minh Châu",
+      "faculty": "Ngoại ngữ",
+      "gpa": 3.41,
+      "subjects": [
+        {
+          "course": "Tiếng Anh học thuật",
+          "credits": 3,
+          "grade": 8.8,
+          "semester": "2025-1"
+        },
+        {
+          "course": "Ngữ âm tiếng Việt",
+          "credits": 2,
+          "grade": 9.2,
+          "semester": "2025-2"
+        }
+      ]
+    },
+    {
+      "mssv": "SV006",
+      "name": "Vũ Hoàng Long",
+      "faculty": "Công nghệ thông tin",
+      "gpa": 3.55,
+      "subjects": [
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 000 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 7.0,
+          "semester": "2025-1"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 001 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 7.1,
+          "semester": "2025-2"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 002 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 7.2,
+          "semester": "2025-1"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 003 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 7.3,
+          "semester": "2025-2"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 004 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 7.4,
+          "semester": "2025-1"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 005 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 7.5,
+          "semester": "2025-2"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 006 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 7.6,
+          "semester": "2025-1"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 007 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 7.7,
+          "semester": "2025-2"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 008 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 7.8,
+          "semester": "2025-1"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 009 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 7.9,
+          "semester": "2025-2"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 010 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 8.0,
+          "semester": "2025-1"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 011 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 8.1,
+          "semester": "2025-2"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 012 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 8.2,
+          "semester": "2025-1"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 013 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 8.3,
+          "semester": "2025-2"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 014 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 8.4,
+          "semester": "2025-1"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 015 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 8.5,
+          "semester": "2025-2"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 016 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 8.6,
+          "semester": "2025-1"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 017 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 8.7,
+          "semester": "2025-2"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 018 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 8.8,
+          "semester": "2025-1"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 019 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 8.9,
+          "semester": "2025-2"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 020 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 9.0,
+          "semester": "2025-1"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 021 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 9.1,
+          "semester": "2025-2"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 022 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 9.2,
+          "semester": "2025-1"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 023 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 9.3,
+          "semester": "2025-2"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 024 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 9.4,
+          "semester": "2025-1"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 025 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 9.5,
+          "semester": "2025-2"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 026 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 9.6,
+          "semester": "2025-1"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 027 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 9.7,
+          "semester": "2025-2"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 028 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 9.8,
+          "semester": "2025-1"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 029 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 9.9,
+          "semester": "2025-2"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 030 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 7.0,
+          "semester": "2025-1"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 031 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 7.1,
+          "semester": "2025-2"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 032 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 7.2,
+          "semester": "2025-1"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 033 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 7.3,
+          "semester": "2025-2"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 034 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 7.4,
+          "semester": "2025-1"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 035 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 7.5,
+          "semester": "2025-2"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 036 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 7.6,
+          "semester": "2025-1"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 037 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 7.7,
+          "semester": "2025-2"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 038 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 7.8,
+          "semester": "2025-1"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 039 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 7.9,
+          "semester": "2025-2"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 040 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 8.0,
+          "semester": "2025-1"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 041 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 8.1,
+          "semester": "2025-2"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 042 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 8.2,
+          "semester": "2025-1"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 043 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 8.3,
+          "semester": "2025-2"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 044 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 8.4,
+          "semester": "2025-1"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 045 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 8.5,
+          "semester": "2025-2"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 046 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 8.6,
+          "semester": "2025-1"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 047 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 8.7,
+          "semester": "2025-2"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 048 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 8.8,
+          "semester": "2025-1"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 049 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 8.9,
+          "semester": "2025-2"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 050 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 9.0,
+          "semester": "2025-1"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 051 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 9.1,
+          "semester": "2025-2"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 052 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 9.2,
+          "semester": "2025-1"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 053 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 9.3,
+          "semester": "2025-2"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 054 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 9.4,
+          "semester": "2025-1"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 055 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 9.5,
+          "semester": "2025-2"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 056 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 9.6,
+          "semester": "2025-1"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 057 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 9.7,
+          "semester": "2025-2"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 058 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 9.8,
+          "semester": "2025-1"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 059 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 9.9,
+          "semester": "2025-2"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 060 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 7.0,
+          "semester": "2025-1"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 061 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 7.1,
+          "semester": "2025-2"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 062 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 7.2,
+          "semester": "2025-1"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 063 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 7.3,
+          "semester": "2025-2"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 064 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 7.4,
+          "semester": "2025-1"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 065 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 7.5,
+          "semester": "2025-2"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 066 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 7.6,
+          "semester": "2025-1"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 067 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 7.7,
+          "semester": "2025-2"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 068 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 7.8,
+          "semester": "2025-1"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 069 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 7.9,
+          "semester": "2025-2"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 070 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 8.0,
+          "semester": "2025-1"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 071 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 8.1,
+          "semester": "2025-2"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 072 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 8.2,
+          "semester": "2025-1"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 073 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 8.3,
+          "semester": "2025-2"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 074 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 8.4,
+          "semester": "2025-1"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 075 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 8.5,
+          "semester": "2025-2"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 076 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 8.6,
+          "semester": "2025-1"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 077 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 8.7,
+          "semester": "2025-2"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 078 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 8.8,
+          "semester": "2025-1"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 079 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 8.9,
+          "semester": "2025-2"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 080 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 9.0,
+          "semester": "2025-1"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 081 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 9.1,
+          "semester": "2025-2"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 082 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 9.2,
+          "semester": "2025-1"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 083 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 9.3,
+          "semester": "2025-2"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 084 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 9.4,
+          "semester": "2025-1"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 085 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 9.5,
+          "semester": "2025-2"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 086 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 9.6,
+          "semester": "2025-1"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 087 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 9.7,
+          "semester": "2025-2"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 088 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 9.8,
+          "semester": "2025-1"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 089 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 9.9,
+          "semester": "2025-2"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 090 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 7.0,
+          "semester": "2025-1"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 091 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 7.1,
+          "semester": "2025-2"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 092 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 7.2,
+          "semester": "2025-1"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 093 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 7.3,
+          "semester": "2025-2"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 094 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 7.4,
+          "semester": "2025-1"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 095 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 7.5,
+          "semester": "2025-2"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 096 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 7.6,
+          "semester": "2025-1"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 097 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 7.7,
+          "semester": "2025-2"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 098 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 7.8,
+          "semester": "2025-1"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 099 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 7.9,
+          "semester": "2025-2"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 100 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 8.0,
+          "semester": "2025-1"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 101 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 8.1,
+          "semester": "2025-2"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 102 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 8.2,
+          "semester": "2025-1"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 103 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 8.3,
+          "semester": "2025-2"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 104 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 8.4,
+          "semester": "2025-1"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 105 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 8.5,
+          "semester": "2025-2"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 106 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 8.6,
+          "semester": "2025-1"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 107 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 8.7,
+          "semester": "2025-2"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 108 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 8.8,
+          "semester": "2025-1"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 109 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 8.9,
+          "semester": "2025-2"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 110 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 9.0,
+          "semester": "2025-1"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 111 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 9.1,
+          "semester": "2025-2"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 112 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 9.2,
+          "semester": "2025-1"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 113 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 9.3,
+          "semester": "2025-2"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 114 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 9.4,
+          "semester": "2025-1"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 115 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 9.5,
+          "semester": "2025-2"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 116 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 9.6,
+          "semester": "2025-1"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 117 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 9.7,
+          "semester": "2025-2"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 118 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 9.8,
+          "semester": "2025-1"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 119 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 9.9,
+          "semester": "2025-2"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 120 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 7.0,
+          "semester": "2025-1"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 121 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 7.1,
+          "semester": "2025-2"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 122 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 7.2,
+          "semester": "2025-1"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 123 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 7.3,
+          "semester": "2025-2"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 124 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 7.4,
+          "semester": "2025-1"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 125 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 7.5,
+          "semester": "2025-2"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 126 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 7.6,
+          "semester": "2025-1"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 127 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 7.7,
+          "semester": "2025-2"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 128 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 7.8,
+          "semester": "2025-1"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 129 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 7.9,
+          "semester": "2025-2"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 130 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 8.0,
+          "semester": "2025-1"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 131 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 8.1,
+          "semester": "2025-2"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 132 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 8.2,
+          "semester": "2025-1"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 133 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 8.3,
+          "semester": "2025-2"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 134 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 8.4,
+          "semester": "2025-1"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 135 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 8.5,
+          "semester": "2025-2"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 136 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 8.6,
+          "semester": "2025-1"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 137 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 8.7,
+          "semester": "2025-2"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 138 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 8.8,
+          "semester": "2025-1"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 139 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 8.9,
+          "semester": "2025-2"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 140 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 9.0,
+          "semester": "2025-1"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 141 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 9.1,
+          "semester": "2025-2"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 142 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 9.2,
+          "semester": "2025-1"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 143 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 9.3,
+          "semester": "2025-2"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 144 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 9.4,
+          "semester": "2025-1"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 145 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 9.5,
+          "semester": "2025-2"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 146 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 9.6,
+          "semester": "2025-1"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 147 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 9.7,
+          "semester": "2025-2"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 148 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 9.8,
+          "semester": "2025-1"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 149 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 9.9,
+          "semester": "2025-2"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 150 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 7.0,
+          "semester": "2025-1"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 151 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 7.1,
+          "semester": "2025-2"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 152 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 7.2,
+          "semester": "2025-1"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 153 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 7.3,
+          "semester": "2025-2"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 154 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 7.4,
+          "semester": "2025-1"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 155 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 7.5,
+          "semester": "2025-2"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 156 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 7.6,
+          "semester": "2025-1"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 157 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 7.7,
+          "semester": "2025-2"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 158 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 7.8,
+          "semester": "2025-1"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 159 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 7.9,
+          "semester": "2025-2"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 160 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 8.0,
+          "semester": "2025-1"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 161 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 8.1,
+          "semester": "2025-2"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 162 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 8.2,
+          "semester": "2025-1"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 163 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 8.3,
+          "semester": "2025-2"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 164 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 8.4,
+          "semester": "2025-1"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 165 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 8.5,
+          "semester": "2025-2"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 166 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 8.6,
+          "semester": "2025-1"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 167 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 8.7,
+          "semester": "2025-2"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 168 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 8.8,
+          "semester": "2025-1"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 169 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 8.9,
+          "semester": "2025-2"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 170 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 9.0,
+          "semester": "2025-1"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 171 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 9.1,
+          "semester": "2025-2"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 172 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 9.2,
+          "semester": "2025-1"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 173 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 9.3,
+          "semester": "2025-2"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 174 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 9.4,
+          "semester": "2025-1"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 175 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 9.5,
+          "semester": "2025-2"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 176 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 9.6,
+          "semester": "2025-1"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 177 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 9.7,
+          "semester": "2025-2"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 178 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 9.8,
+          "semester": "2025-1"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 179 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 9.9,
+          "semester": "2025-2"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 180 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 7.0,
+          "semester": "2025-1"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 181 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 7.1,
+          "semester": "2025-2"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 182 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 7.2,
+          "semester": "2025-1"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 183 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 7.3,
+          "semester": "2025-2"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 184 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 7.4,
+          "semester": "2025-1"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 185 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 7.5,
+          "semester": "2025-2"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 186 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 7.6,
+          "semester": "2025-1"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 187 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 7.7,
+          "semester": "2025-2"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 188 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 7.8,
+          "semester": "2025-1"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 189 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 7.9,
+          "semester": "2025-2"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 190 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 8.0,
+          "semester": "2025-1"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 191 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 8.1,
+          "semester": "2025-2"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 192 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 8.2,
+          "semester": "2025-1"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 193 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 8.3,
+          "semester": "2025-2"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 194 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 8.4,
+          "semester": "2025-1"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 195 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 8.5,
+          "semester": "2025-2"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 196 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 8.6,
+          "semester": "2025-1"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 197 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 8.7,
+          "semester": "2025-2"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 198 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 8.8,
+          "semester": "2025-1"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 199 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 8.9,
+          "semester": "2025-2"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 200 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 9.0,
+          "semester": "2025-1"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 201 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 9.1,
+          "semester": "2025-2"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 202 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 9.2,
+          "semester": "2025-1"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 203 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 9.3,
+          "semester": "2025-2"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 204 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 9.4,
+          "semester": "2025-1"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 205 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 9.5,
+          "semester": "2025-2"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 206 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 9.6,
+          "semester": "2025-1"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 207 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 9.7,
+          "semester": "2025-2"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 208 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 9.8,
+          "semester": "2025-1"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 209 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 9.9,
+          "semester": "2025-2"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 210 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 7.0,
+          "semester": "2025-1"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 211 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 7.1,
+          "semester": "2025-2"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 212 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 7.2,
+          "semester": "2025-1"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 213 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 7.3,
+          "semester": "2025-2"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 214 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 7.4,
+          "semester": "2025-1"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 215 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 7.5,
+          "semester": "2025-2"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 216 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 7.6,
+          "semester": "2025-1"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 217 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 7.7,
+          "semester": "2025-2"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 218 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 7.8,
+          "semester": "2025-1"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 219 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 7.9,
+          "semester": "2025-2"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 220 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 8.0,
+          "semester": "2025-1"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 221 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 8.1,
+          "semester": "2025-2"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 222 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 8.2,
+          "semester": "2025-1"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 223 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 8.3,
+          "semester": "2025-2"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 224 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 8.4,
+          "semester": "2025-1"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 225 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 8.5,
+          "semester": "2025-2"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 226 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 8.6,
+          "semester": "2025-1"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 227 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 8.7,
+          "semester": "2025-2"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 228 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 8.8,
+          "semester": "2025-1"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 229 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 8.9,
+          "semester": "2025-2"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 230 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 9.0,
+          "semester": "2025-1"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 231 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 9.1,
+          "semester": "2025-2"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 232 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 9.2,
+          "semester": "2025-1"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 233 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 9.3,
+          "semester": "2025-2"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 234 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 9.4,
+          "semester": "2025-1"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 235 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 9.5,
+          "semester": "2025-2"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 236 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 9.6,
+          "semester": "2025-1"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 237 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 9.7,
+          "semester": "2025-2"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 238 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 9.8,
+          "semester": "2025-1"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 239 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 9.9,
+          "semester": "2025-2"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 240 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 7.0,
+          "semester": "2025-1"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 241 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 7.1,
+          "semester": "2025-2"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 242 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 7.2,
+          "semester": "2025-1"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 243 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 7.3,
+          "semester": "2025-2"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 244 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 7.4,
+          "semester": "2025-1"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 245 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 7.5,
+          "semester": "2025-2"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 246 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 7.6,
+          "semester": "2025-1"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 247 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 7.7,
+          "semester": "2025-2"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 248 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 7.8,
+          "semester": "2025-1"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 249 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 7.9,
+          "semester": "2025-2"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 250 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 8.0,
+          "semester": "2025-1"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 251 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 8.1,
+          "semester": "2025-2"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 252 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 8.2,
+          "semester": "2025-1"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 253 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 8.3,
+          "semester": "2025-2"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 254 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 8.4,
+          "semester": "2025-1"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 255 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 8.5,
+          "semester": "2025-2"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 256 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 8.6,
+          "semester": "2025-1"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 257 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 8.7,
+          "semester": "2025-2"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 258 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 8.8,
+          "semester": "2025-1"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 259 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 8.9,
+          "semester": "2025-2"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 260 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 9.0,
+          "semester": "2025-1"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 261 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 9.1,
+          "semester": "2025-2"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 262 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 9.2,
+          "semester": "2025-1"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 263 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 9.3,
+          "semester": "2025-2"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 264 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 9.4,
+          "semester": "2025-1"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 265 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 9.5,
+          "semester": "2025-2"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 266 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 9.6,
+          "semester": "2025-1"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 267 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 9.7,
+          "semester": "2025-2"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 268 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 9.8,
+          "semester": "2025-1"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 269 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 9.9,
+          "semester": "2025-2"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 270 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 7.0,
+          "semester": "2025-1"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 271 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 7.1,
+          "semester": "2025-2"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 272 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 7.2,
+          "semester": "2025-1"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 273 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 7.3,
+          "semester": "2025-2"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 274 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 7.4,
+          "semester": "2025-1"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 275 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 7.5,
+          "semester": "2025-2"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 276 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 7.6,
+          "semester": "2025-1"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 277 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 7.7,
+          "semester": "2025-2"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 278 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 7.8,
+          "semester": "2025-1"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 279 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 7.9,
+          "semester": "2025-2"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 280 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 8.0,
+          "semester": "2025-1"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 281 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 8.1,
+          "semester": "2025-2"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 282 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 8.2,
+          "semester": "2025-1"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 283 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 8.3,
+          "semester": "2025-2"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 284 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 8.4,
+          "semester": "2025-1"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 285 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 8.5,
+          "semester": "2025-2"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 286 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 8.6,
+          "semester": "2025-1"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 287 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 8.7,
+          "semester": "2025-2"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 288 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 8.8,
+          "semester": "2025-1"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 289 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 8.9,
+          "semester": "2025-2"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 290 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 9.0,
+          "semester": "2025-1"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 291 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 9.1,
+          "semester": "2025-2"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 292 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 9.2,
+          "semester": "2025-1"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 293 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 9.3,
+          "semester": "2025-2"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 294 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 9.4,
+          "semester": "2025-1"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 295 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 9.5,
+          "semester": "2025-2"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 296 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 9.6,
+          "semester": "2025-1"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 297 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 9.7,
+          "semester": "2025-2"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 298 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 9.8,
+          "semester": "2025-1"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 299 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 9.9,
+          "semester": "2025-2"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 300 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 7.0,
+          "semester": "2025-1"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 301 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 7.1,
+          "semester": "2025-2"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 302 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 7.2,
+          "semester": "2025-1"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 303 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 7.3,
+          "semester": "2025-2"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 304 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 7.4,
+          "semester": "2025-1"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 305 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 7.5,
+          "semester": "2025-2"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 306 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 7.6,
+          "semester": "2025-1"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 307 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 7.7,
+          "semester": "2025-2"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 308 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 7.8,
+          "semester": "2025-1"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 309 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 7.9,
+          "semester": "2025-2"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 310 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 8.0,
+          "semester": "2025-1"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 311 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 8.1,
+          "semester": "2025-2"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 312 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 8.2,
+          "semester": "2025-1"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 313 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 8.3,
+          "semester": "2025-2"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 314 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 8.4,
+          "semester": "2025-1"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 315 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 8.5,
+          "semester": "2025-2"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 316 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 8.6,
+          "semester": "2025-1"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 317 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 8.7,
+          "semester": "2025-2"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 318 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 8.8,
+          "semester": "2025-1"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 319 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 8.9,
+          "semester": "2025-2"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 320 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 9.0,
+          "semester": "2025-1"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 321 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 9.1,
+          "semester": "2025-2"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 322 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 9.2,
+          "semester": "2025-1"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 323 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 9.3,
+          "semester": "2025-2"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 324 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 9.4,
+          "semester": "2025-1"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 325 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 9.5,
+          "semester": "2025-2"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 326 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 9.6,
+          "semester": "2025-1"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 327 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 9.7,
+          "semester": "2025-2"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 328 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 9.8,
+          "semester": "2025-1"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 329 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 9.9,
+          "semester": "2025-2"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 330 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 7.0,
+          "semester": "2025-1"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 331 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 7.1,
+          "semester": "2025-2"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 332 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 7.2,
+          "semester": "2025-1"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 333 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 7.3,
+          "semester": "2025-2"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 334 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 7.4,
+          "semester": "2025-1"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 335 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 7.5,
+          "semester": "2025-2"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 336 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 7.6,
+          "semester": "2025-1"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 337 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 7.7,
+          "semester": "2025-2"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 338 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 7.8,
+          "semester": "2025-1"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 339 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 7.9,
+          "semester": "2025-2"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 340 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 8.0,
+          "semester": "2025-1"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 341 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 8.1,
+          "semester": "2025-2"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 342 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 8.2,
+          "semester": "2025-1"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 343 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 8.3,
+          "semester": "2025-2"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 344 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 8.4,
+          "semester": "2025-1"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 345 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 8.5,
+          "semester": "2025-2"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 346 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 8.6,
+          "semester": "2025-1"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 347 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 8.7,
+          "semester": "2025-2"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 348 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 8.8,
+          "semester": "2025-1"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 349 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 8.9,
+          "semester": "2025-2"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 350 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 9.0,
+          "semester": "2025-1"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 351 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 9.1,
+          "semester": "2025-2"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 352 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 9.2,
+          "semester": "2025-1"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 353 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 9.3,
+          "semester": "2025-2"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 354 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 9.4,
+          "semester": "2025-1"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 355 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 9.5,
+          "semester": "2025-2"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 356 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 9.6,
+          "semester": "2025-1"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 357 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 9.7,
+          "semester": "2025-2"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 358 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 9.8,
+          "semester": "2025-1"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 359 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 9.9,
+          "semester": "2025-2"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 360 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 7.0,
+          "semester": "2025-1"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 361 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 7.1,
+          "semester": "2025-2"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 362 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 7.2,
+          "semester": "2025-1"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 363 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 7.3,
+          "semester": "2025-2"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 364 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 7.4,
+          "semester": "2025-1"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 365 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 7.5,
+          "semester": "2025-2"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 366 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 7.6,
+          "semester": "2025-1"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 367 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 7.7,
+          "semester": "2025-2"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 368 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 7.8,
+          "semester": "2025-1"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 369 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 7.9,
+          "semester": "2025-2"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 370 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 8.0,
+          "semester": "2025-1"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 371 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 8.1,
+          "semester": "2025-2"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 372 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 8.2,
+          "semester": "2025-1"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 373 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 8.3,
+          "semester": "2025-2"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 374 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 8.4,
+          "semester": "2025-1"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 375 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 8.5,
+          "semester": "2025-2"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 376 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 8.6,
+          "semester": "2025-1"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 377 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 8.7,
+          "semester": "2025-2"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 378 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 8.8,
+          "semester": "2025-1"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 379 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 8.9,
+          "semester": "2025-2"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 380 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 9.0,
+          "semester": "2025-1"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 381 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 9.1,
+          "semester": "2025-2"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 382 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 9.2,
+          "semester": "2025-1"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 383 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 9.3,
+          "semester": "2025-2"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 384 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 9.4,
+          "semester": "2025-1"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 385 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 9.5,
+          "semester": "2025-2"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 386 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 9.6,
+          "semester": "2025-1"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 387 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 9.7,
+          "semester": "2025-2"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 388 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 9.8,
+          "semester": "2025-1"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 389 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 9.9,
+          "semester": "2025-2"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 390 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 7.0,
+          "semester": "2025-1"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 391 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 7.1,
+          "semester": "2025-2"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 392 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 7.2,
+          "semester": "2025-1"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 393 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 7.3,
+          "semester": "2025-2"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 394 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 7.4,
+          "semester": "2025-1"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 395 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 7.5,
+          "semester": "2025-2"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 396 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 7.6,
+          "semester": "2025-1"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 397 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 7.7,
+          "semester": "2025-2"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 398 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 7.8,
+          "semester": "2025-1"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 399 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 7.9,
+          "semester": "2025-2"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 400 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 8.0,
+          "semester": "2025-1"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 401 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 8.1,
+          "semester": "2025-2"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 402 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 8.2,
+          "semester": "2025-1"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 403 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 8.3,
+          "semester": "2025-2"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 404 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 8.4,
+          "semester": "2025-1"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 405 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 8.5,
+          "semester": "2025-2"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 406 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 8.6,
+          "semester": "2025-1"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 407 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 8.7,
+          "semester": "2025-2"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 408 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 8.8,
+          "semester": "2025-1"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 409 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 8.9,
+          "semester": "2025-2"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 410 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 9.0,
+          "semester": "2025-1"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 411 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 9.1,
+          "semester": "2025-2"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 412 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 9.2,
+          "semester": "2025-1"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 413 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 9.3,
+          "semester": "2025-2"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 414 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 9.4,
+          "semester": "2025-1"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 415 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 9.5,
+          "semester": "2025-2"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 416 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 9.6,
+          "semester": "2025-1"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 417 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 9.7,
+          "semester": "2025-2"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 418 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 9.8,
+          "semester": "2025-1"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 419 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 9.9,
+          "semester": "2025-2"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 420 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 7.0,
+          "semester": "2025-1"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 421 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 7.1,
+          "semester": "2025-2"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 422 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 7.2,
+          "semester": "2025-1"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 423 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 7.3,
+          "semester": "2025-2"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 424 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 7.4,
+          "semester": "2025-1"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 425 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 7.5,
+          "semester": "2025-2"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 426 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 7.6,
+          "semester": "2025-1"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 427 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 7.7,
+          "semester": "2025-2"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 428 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 7.8,
+          "semester": "2025-1"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 429 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 7.9,
+          "semester": "2025-2"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 430 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 8.0,
+          "semester": "2025-1"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 431 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 8.1,
+          "semester": "2025-2"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 432 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 8.2,
+          "semester": "2025-1"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 433 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 8.3,
+          "semester": "2025-2"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 434 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 8.4,
+          "semester": "2025-1"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 435 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 8.5,
+          "semester": "2025-2"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 436 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 8.6,
+          "semester": "2025-1"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 437 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 8.7,
+          "semester": "2025-2"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 438 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 8.8,
+          "semester": "2025-1"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 439 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 8.9,
+          "semester": "2025-2"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 440 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 9.0,
+          "semester": "2025-1"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 441 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 9.1,
+          "semester": "2025-2"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 442 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 9.2,
+          "semester": "2025-1"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 443 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 9.3,
+          "semester": "2025-2"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 444 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 9.4,
+          "semester": "2025-1"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 445 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 9.5,
+          "semester": "2025-2"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 446 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 9.6,
+          "semester": "2025-1"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 447 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 9.7,
+          "semester": "2025-2"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 448 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 9.8,
+          "semester": "2025-1"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 449 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 9.9,
+          "semester": "2025-2"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 450 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 7.0,
+          "semester": "2025-1"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 451 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 7.1,
+          "semester": "2025-2"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 452 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 7.2,
+          "semester": "2025-1"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 453 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 7.3,
+          "semester": "2025-2"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 454 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 7.4,
+          "semester": "2025-1"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 455 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 7.5,
+          "semester": "2025-2"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 456 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 7.6,
+          "semester": "2025-1"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 457 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 7.7,
+          "semester": "2025-2"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 458 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 7.8,
+          "semester": "2025-1"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 459 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 7.9,
+          "semester": "2025-2"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 460 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 8.0,
+          "semester": "2025-1"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 461 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 8.1,
+          "semester": "2025-2"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 462 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 8.2,
+          "semester": "2025-1"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 463 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 8.3,
+          "semester": "2025-2"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 464 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 8.4,
+          "semester": "2025-1"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 465 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 8.5,
+          "semester": "2025-2"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 466 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 8.6,
+          "semester": "2025-1"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 467 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 8.7,
+          "semester": "2025-2"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 468 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 8.8,
+          "semester": "2025-1"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 469 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 8.9,
+          "semester": "2025-2"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 470 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 9.0,
+          "semester": "2025-1"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 471 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 9.1,
+          "semester": "2025-2"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 472 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 9.2,
+          "semester": "2025-1"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 473 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 9.3,
+          "semester": "2025-2"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 474 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 9.4,
+          "semester": "2025-1"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 475 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 9.5,
+          "semester": "2025-2"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 476 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 9.6,
+          "semester": "2025-1"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 477 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 9.7,
+          "semester": "2025-2"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 478 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 9.8,
+          "semester": "2025-1"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 479 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 9.9,
+          "semester": "2025-2"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 480 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 7.0,
+          "semester": "2025-1"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 481 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 7.1,
+          "semester": "2025-2"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 482 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 7.2,
+          "semester": "2025-1"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 483 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 7.3,
+          "semester": "2025-2"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 484 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 7.4,
+          "semester": "2025-1"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 485 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 7.5,
+          "semester": "2025-2"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 486 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 7.6,
+          "semester": "2025-1"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 487 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 7.7,
+          "semester": "2025-2"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 488 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 7.8,
+          "semester": "2025-1"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 489 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 7.9,
+          "semester": "2025-2"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 490 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 8.0,
+          "semester": "2025-1"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 491 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 8.1,
+          "semester": "2025-2"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 492 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 8.2,
+          "semester": "2025-1"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 493 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 8.3,
+          "semester": "2025-2"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 494 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 8.4,
+          "semester": "2025-1"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 495 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 8.5,
+          "semester": "2025-2"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 496 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 8.6,
+          "semester": "2025-1"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 497 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 8.7,
+          "semester": "2025-2"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 498 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 8.8,
+          "semester": "2025-1"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 499 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 8.9,
+          "semester": "2025-2"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 500 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 9.0,
+          "semester": "2025-1"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 501 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 9.1,
+          "semester": "2025-2"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 502 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 9.2,
+          "semester": "2025-1"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 503 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 9.3,
+          "semester": "2025-2"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 504 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 9.4,
+          "semester": "2025-1"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 505 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 9.5,
+          "semester": "2025-2"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 506 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 9.6,
+          "semester": "2025-1"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 507 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 9.7,
+          "semester": "2025-2"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 508 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 9.8,
+          "semester": "2025-1"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 509 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 9.9,
+          "semester": "2025-2"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 510 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 7.0,
+          "semester": "2025-1"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 511 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 7.1,
+          "semester": "2025-2"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 512 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 7.2,
+          "semester": "2025-1"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 513 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 7.3,
+          "semester": "2025-2"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 514 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 7.4,
+          "semester": "2025-1"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 515 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 7.5,
+          "semester": "2025-2"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 516 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 7.6,
+          "semester": "2025-1"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 517 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 7.7,
+          "semester": "2025-2"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 518 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 7.8,
+          "semester": "2025-1"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 519 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 7.9,
+          "semester": "2025-2"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 520 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 8.0,
+          "semester": "2025-1"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 521 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 8.1,
+          "semester": "2025-2"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 522 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 8.2,
+          "semester": "2025-1"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 523 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 8.3,
+          "semester": "2025-2"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 524 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 8.4,
+          "semester": "2025-1"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 525 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 8.5,
+          "semester": "2025-2"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 526 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 8.6,
+          "semester": "2025-1"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 527 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 8.7,
+          "semester": "2025-2"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 528 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 8.8,
+          "semester": "2025-1"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 529 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 8.9,
+          "semester": "2025-2"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 530 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 9.0,
+          "semester": "2025-1"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 531 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 9.1,
+          "semester": "2025-2"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 532 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 9.2,
+          "semester": "2025-1"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 533 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 9.3,
+          "semester": "2025-2"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 534 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 9.4,
+          "semester": "2025-1"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 535 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 9.5,
+          "semester": "2025-2"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 536 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 9.6,
+          "semester": "2025-1"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 537 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 9.7,
+          "semester": "2025-2"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 538 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 9.8,
+          "semester": "2025-1"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 539 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 9.9,
+          "semester": "2025-2"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 540 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 7.0,
+          "semester": "2025-1"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 541 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 7.1,
+          "semester": "2025-2"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 542 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 7.2,
+          "semester": "2025-1"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 543 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 7.3,
+          "semester": "2025-2"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 544 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 7.4,
+          "semester": "2025-1"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 545 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 7.5,
+          "semester": "2025-2"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 546 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 7.6,
+          "semester": "2025-1"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 547 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 7.7,
+          "semester": "2025-2"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 548 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 7.8,
+          "semester": "2025-1"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 549 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 7.9,
+          "semester": "2025-2"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 550 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 8.0,
+          "semester": "2025-1"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 551 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 8.1,
+          "semester": "2025-2"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 552 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 8.2,
+          "semester": "2025-1"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 553 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 8.3,
+          "semester": "2025-2"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 554 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 8.4,
+          "semester": "2025-1"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 555 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 8.5,
+          "semester": "2025-2"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 556 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 8.6,
+          "semester": "2025-1"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 557 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 8.7,
+          "semester": "2025-2"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 558 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 8.8,
+          "semester": "2025-1"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 559 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 8.9,
+          "semester": "2025-2"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 560 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 9.0,
+          "semester": "2025-1"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 561 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 9.1,
+          "semester": "2025-2"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 562 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 9.2,
+          "semester": "2025-1"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 563 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 9.3,
+          "semester": "2025-2"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 564 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 9.4,
+          "semester": "2025-1"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 565 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 9.5,
+          "semester": "2025-2"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 566 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 9.6,
+          "semester": "2025-1"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 567 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 9.7,
+          "semester": "2025-2"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 568 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 9.8,
+          "semester": "2025-1"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 569 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 9.9,
+          "semester": "2025-2"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 570 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 7.0,
+          "semester": "2025-1"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 571 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 7.1,
+          "semester": "2025-2"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 572 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 7.2,
+          "semester": "2025-1"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 573 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 7.3,
+          "semester": "2025-2"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 574 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 7.4,
+          "semester": "2025-1"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 575 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 7.5,
+          "semester": "2025-2"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 576 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 7.6,
+          "semester": "2025-1"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 577 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 7.7,
+          "semester": "2025-2"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 578 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 7.8,
+          "semester": "2025-1"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 579 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 7.9,
+          "semester": "2025-2"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 580 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 8.0,
+          "semester": "2025-1"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 581 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 8.1,
+          "semester": "2025-2"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 582 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 8.2,
+          "semester": "2025-1"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 583 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 8.3,
+          "semester": "2025-2"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 584 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 8.4,
+          "semester": "2025-1"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 585 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 8.5,
+          "semester": "2025-2"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 586 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 8.6,
+          "semester": "2025-1"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 587 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 8.7,
+          "semester": "2025-2"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 588 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 8.8,
+          "semester": "2025-1"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 589 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 8.9,
+          "semester": "2025-2"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 590 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 9.0,
+          "semester": "2025-1"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 591 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 9.1,
+          "semester": "2025-2"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 592 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 9.2,
+          "semester": "2025-1"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 593 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 9.3,
+          "semester": "2025-2"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 594 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 9.4,
+          "semester": "2025-1"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 595 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 9.5,
+          "semester": "2025-2"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 596 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 9.6,
+          "semester": "2025-1"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 597 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 9.7,
+          "semester": "2025-2"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 598 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 9.8,
+          "semester": "2025-1"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 599 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 9.9,
+          "semester": "2025-2"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 600 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 7.0,
+          "semester": "2025-1"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 601 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 7.1,
+          "semester": "2025-2"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 602 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 7.2,
+          "semester": "2025-1"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 603 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 7.3,
+          "semester": "2025-2"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 604 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 7.4,
+          "semester": "2025-1"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 605 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 7.5,
+          "semester": "2025-2"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 606 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 7.6,
+          "semester": "2025-1"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 607 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 7.7,
+          "semester": "2025-2"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 608 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 7.8,
+          "semester": "2025-1"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 609 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 7.9,
+          "semester": "2025-2"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 610 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 8.0,
+          "semester": "2025-1"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 611 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 8.1,
+          "semester": "2025-2"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 612 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 8.2,
+          "semester": "2025-1"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 613 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 8.3,
+          "semester": "2025-2"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 614 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 8.4,
+          "semester": "2025-1"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 615 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 8.5,
+          "semester": "2025-2"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 616 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 8.6,
+          "semester": "2025-1"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 617 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 8.7,
+          "semester": "2025-2"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 618 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 8.8,
+          "semester": "2025-1"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 619 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 8.9,
+          "semester": "2025-2"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 620 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 9.0,
+          "semester": "2025-1"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 621 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 9.1,
+          "semester": "2025-2"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 622 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 9.2,
+          "semester": "2025-1"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 623 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 9.3,
+          "semester": "2025-2"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 624 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 9.4,
+          "semester": "2025-1"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 625 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 9.5,
+          "semester": "2025-2"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 626 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 9.6,
+          "semester": "2025-1"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 627 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 9.7,
+          "semester": "2025-2"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 628 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 9.8,
+          "semester": "2025-1"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 629 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 9.9,
+          "semester": "2025-2"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 630 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 7.0,
+          "semester": "2025-1"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 631 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 7.1,
+          "semester": "2025-2"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 632 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 7.2,
+          "semester": "2025-1"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 633 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 7.3,
+          "semester": "2025-2"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 634 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 7.4,
+          "semester": "2025-1"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 635 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 7.5,
+          "semester": "2025-2"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 636 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 7.6,
+          "semester": "2025-1"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 637 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 7.7,
+          "semester": "2025-2"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 638 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 7.8,
+          "semester": "2025-1"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 639 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 7.9,
+          "semester": "2025-2"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 640 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 8.0,
+          "semester": "2025-1"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 641 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 8.1,
+          "semester": "2025-2"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 642 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 8.2,
+          "semester": "2025-1"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 643 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 8.3,
+          "semester": "2025-2"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 644 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 8.4,
+          "semester": "2025-1"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 645 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 8.5,
+          "semester": "2025-2"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 646 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 8.6,
+          "semester": "2025-1"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 647 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 8.7,
+          "semester": "2025-2"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 648 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 8.8,
+          "semester": "2025-1"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 649 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 8.9,
+          "semester": "2025-2"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 650 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 9.0,
+          "semester": "2025-1"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 651 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 9.1,
+          "semester": "2025-2"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 652 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 9.2,
+          "semester": "2025-1"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 653 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 9.3,
+          "semester": "2025-2"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 654 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 9.4,
+          "semester": "2025-1"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 655 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 9.5,
+          "semester": "2025-2"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 656 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 9.6,
+          "semester": "2025-1"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 657 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 9.7,
+          "semester": "2025-2"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 658 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 9.8,
+          "semester": "2025-1"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 659 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 9.9,
+          "semester": "2025-2"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 660 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 7.0,
+          "semester": "2025-1"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 661 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 7.1,
+          "semester": "2025-2"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 662 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 7.2,
+          "semester": "2025-1"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 663 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 7.3,
+          "semester": "2025-2"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 664 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 7.4,
+          "semester": "2025-1"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 665 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 7.5,
+          "semester": "2025-2"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 666 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 7.6,
+          "semester": "2025-1"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 667 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 7.7,
+          "semester": "2025-2"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 668 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 7.8,
+          "semester": "2025-1"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 669 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 7.9,
+          "semester": "2025-2"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 670 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 8.0,
+          "semester": "2025-1"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 671 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 8.1,
+          "semester": "2025-2"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 672 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 8.2,
+          "semester": "2025-1"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 673 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 8.3,
+          "semester": "2025-2"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 674 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 8.4,
+          "semester": "2025-1"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 675 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 8.5,
+          "semester": "2025-2"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 676 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 8.6,
+          "semester": "2025-1"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 677 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 8.7,
+          "semester": "2025-2"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 678 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 8.8,
+          "semester": "2025-1"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 679 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 8.9,
+          "semester": "2025-2"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 680 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 9.0,
+          "semester": "2025-1"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 681 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 9.1,
+          "semester": "2025-2"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 682 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 9.2,
+          "semester": "2025-1"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 683 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 9.3,
+          "semester": "2025-2"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 684 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 9.4,
+          "semester": "2025-1"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 685 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 9.5,
+          "semester": "2025-2"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 686 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 9.6,
+          "semester": "2025-1"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 687 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 9.7,
+          "semester": "2025-2"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 688 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 9.8,
+          "semester": "2025-1"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 689 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 9.9,
+          "semester": "2025-2"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 690 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 7.0,
+          "semester": "2025-1"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 691 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 7.1,
+          "semester": "2025-2"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 692 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 7.2,
+          "semester": "2025-1"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 693 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 7.3,
+          "semester": "2025-2"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 694 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 7.4,
+          "semester": "2025-1"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 695 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 7.5,
+          "semester": "2025-2"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 696 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 7.6,
+          "semester": "2025-1"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 697 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 7.7,
+          "semester": "2025-2"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 698 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 7.8,
+          "semester": "2025-1"
+        },
+        {
+          "course": "Môn học chuyên đề mạng máy tính số 699 với nội dung kiểm thử tải dài",
+          "credits": 3,
+          "grade": 7.9,
+          "semester": "2025-2"
+        }
+      ]
+    }
+  ]
+}
