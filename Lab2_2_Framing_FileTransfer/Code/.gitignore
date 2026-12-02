@@ -1,0 +1,8 @@
+bin/
+obj/
+uploads/
+test-uploads/
+server-log.txt
+server-err.txt
+.vs/
+
