@@ -1,0 +1,26 @@
+Spreadsheet runtime warmup failed during python startup
+Traceback (most recent call last):
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/patches/warm_spreadsheet_runtime_on_startup.py", line 26, in warm_spreadsheet_runtime_on_startup
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/spreadsheet_warmup.py", line 785, in warm_spreadsheet_runtime
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/spreadsheet_warmup.py", line 718, in _warm_feature_flows
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/spreadsheet_warmup.py", line 509, in _warm_drawing_and_image_flows
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/generated/interface/models.py", line 32861, in bring_to_front
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/rpc/remote.py", line 764, in __call__
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/rpc/client.py", line 175, in call
+artifact_tool.rpc.client.RemoteError: Element ordering requires an owning element collection.
+test_01_lookup_existing_returns_200 (test_protocol.ProtocolTests.test_01_lookup_existing_returns_200) ... ok
+test_02_lookup_missing_returns_404 (test_protocol.ProtocolTests.test_02_lookup_missing_returns_404) ... ok
+test_03_add_then_lookup (test_protocol.ProtocolTests.test_03_add_then_lookup) ... ok
+test_04_missing_word_returns_400 (test_protocol.ProtocolTests.test_04_missing_word_returns_400) ... ok
+test_05_empty_add_fields_returns_400 (test_protocol.ProtocolTests.test_05_empty_add_fields_returns_400) ... ok
+test_06_unknown_command_returns_400 (test_protocol.ProtocolTests.test_06_unknown_command_returns_400) ... ok
+test_07_quit_returns_200_and_quit_flag (test_protocol.ProtocolTests.test_07_quit_returns_200_and_quit_flag) ... ok
+test_08_recv_exact_handles_fragmented_tcp_data (test_protocol.ProtocolTests.test_08_recv_exact_handles_fragmented_tcp_data) ... ok
+test_09_recv_json_rejects_oversized_frame (test_protocol.ProtocolTests.test_09_recv_json_rejects_oversized_frame) ... ok
+test_10_recv_json_rejects_invalid_json (test_protocol.ProtocolTests.test_10_recv_json_rejects_invalid_json) ... ok
+test_11_recv_exact_detects_peer_closed_mid_frame (test_protocol.ProtocolTests.test_11_recv_exact_detects_peer_closed_mid_frame) ... ok
+
+----------------------------------------------------------------------
+Ran 11 tests in 0.001s
+
+OK

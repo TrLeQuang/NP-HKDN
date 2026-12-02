@@ -1,0 +1,37 @@
+ĐẶC TẢ GIAO THỨC – LAB 2.3
+Dịch vụ tra cứu từ điển Anh – Việt dùng JSON qua TCP
+
+1. Mục đích và phạm vi
+Xây dựng dịch vụ TCP cho phép client tra cứu từ tiếng Anh, thêm cặp từ Anh–Việt và kết thúc phiên. Dữ liệu trao đổi là JSON mã hóa UTF-8. Bản thực hành lưu dữ liệu trong bộ nhớ, không dùng cơ sở dữ liệu.
+
+2. Kết nối và đóng khung thông điệp
+- Giao thức vận chuyển: TCP, IPv4.
+- Server mặc định: 127.0.0.1, cổng 5001.
+- Mỗi thông điệp gồm: 4 byte unsigned integer biểu diễn độ dài payload theo Big-endian, tiếp theo là payload JSON UTF-8.
+- Độ dài chỉ tính phần JSON, không tính 4 byte header.
+- Kích thước payload hợp lệ: từ 1 byte đến 1 MiB (1.048.576 byte).
+- Hai phía phải đọc đủ 4 byte header và đủ số byte payload; không giả định một lần recv() nhận đủ dữ liệu.
+- Mỗi kết nối có thể gửi nhiều request tuần tự. Server xử lý từng request rồi trả một response tương ứng.
+
+3. Cấu trúc request
+Request phải là JSON object và có trường command dạng chuỗi.
+LOOKUP: {"command":"LOOKUP","word":"hello"}
+ADD: {"command":"ADD","word":"school","meaning":"trường học"}
+QUIT: {"command":"QUIT"}
+Tên lệnh không phân biệt chữ hoa/chữ thường. word và meaning phải là chuỗi không rỗng sau khi loại bỏ khoảng trắng. Từ khóa được chuẩn hóa về chữ thường.
+
+4. Cấu trúc response
+Response có dạng: {"status":200,"message":"...","data":{...}}
+- 200: xử lý thành công.
+- 400: request sai định dạng, thiếu trường, dữ liệu không hợp lệ hoặc lệnh không hỗ trợ.
+- 404: không tìm thấy từ cần tra cứu.
+Trường data có thể vắng mặt nếu không có dữ liệu trả về.
+
+5. Quy tắc xử lý lệnh
+- LOOKUP: tìm word trong từ điển. Có thì trả 200 và data gồm word, meaning; không có thì trả 404.
+- ADD: thêm mới hoặc cập nhật cặp word–meaning, trả 200 và dữ liệu vừa lưu.
+- QUIT: trả 200, sau đó server đóng kết nối.
+- Lỗi JSON/UTF-8 hoặc frame sai kích thước: server gửi lỗi 400 nếu còn có thể, sau đó đóng kết nối vì không thể bảo đảm đồng bộ luồng TCP.
+
+6. Timeout, đồng thời và giới hạn
+Server đặt timeout đọc 30 giây cho mỗi kết nối. Mỗi client được phục vụ bởi một thread riêng. Server đóng socket trong khối finally để bảo đảm giải phóng tài nguyên. Payload vượt 1 MiB bị từ chối. Bản lab chưa triển khai TLS, xác thực người dùng hoặc lưu trữ bền vững.
