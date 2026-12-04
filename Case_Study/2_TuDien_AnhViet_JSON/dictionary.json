@@ -1,0 +1,121 @@
+{
+  "algorithm": {
+    "word": "algorithm",
+    "phonetic": "/ˈæl.ɡə.rɪ.ðəm/",
+    "part_of_speech": "danh từ",
+    "meaning": "thuật toán, giải thuật xử lý bài toán theo từng bước xác định",
+    "example": "Dijkstra's algorithm finds the shortest path in a network graph."
+  },
+  "bandwidth": {
+    "word": "bandwidth",
+    "phonetic": "/ˈbænd.wɪdθ/",
+    "part_of_speech": "danh từ",
+    "meaning": "băng thông, tốc độ truyền dữ liệu tối đa của kênh truyền",
+    "example": "High bandwidth allows faster streaming of large files."
+  },
+  "client": {
+    "word": "client",
+    "phonetic": "/ˈklaɪ.ənt/",
+    "part_of_speech": "danh từ",
+    "meaning": "máy khách, tiến trình gửi yêu cầu tới máy chủ",
+    "example": "The TCP client connects to the server on port 9002."
+  },
+  "coalescing": {
+    "word": "coalescing",
+    "phonetic": "/ˌkəʊ.əˈles.ɪŋ/",
+    "part_of_speech": "danh từ",
+    "meaning": "hiện tượng gộp/dính gói dữ liệu trên luồng TCP",
+    "example": "Length-prefixed framing prevents message coalescing errors."
+  },
+  "concurrency": {
+    "word": "concurrency",
+    "phonetic": "/kənˈkʌr.ən.si/",
+    "part_of_speech": "danh từ",
+    "meaning": "tính đồng thời, khả năng xử lý nhiều tác vụ cùng lúc",
+    "example": "Multi-threading improves server concurrency."
+  },
+  "datagram": {
+    "word": "datagram",
+    "phonetic": "/ˈdeɪ.tə.ɡræm/",
+    "part_of_speech": "danh từ",
+    "meaning": "gói dữ liệu độc lập (thường dùng trong giao thức UDP)",
+    "example": "UDP sends discrete datagrams without maintaining a connection."
+  },
+  "encapsulation": {
+    "word": "encapsulation",
+    "phonetic": "/ɪnˌkæp.sjʊˈleɪ.ʃən/",
+    "part_of_speech": "danh từ",
+    "meaning": "sự đóng gói dữ liệu qua các tầng giao thức mạng",
+    "example": "Each network layer adds its own header during encapsulation."
+  },
+  "encryption": {
+    "word": "encryption",
+    "phonetic": "/ɪnˈkrɪp.ʃən/",
+    "part_of_speech": "danh từ",
+    "meaning": "mã hóa dữ liệu nhằm bảo vệ tính bí mật khi truyền tải",
+    "example": "TLS uses encryption to protect traffic against eavesdropping."
+  },
+  "fragmentation": {
+    "word": "fragmentation",
+    "phonetic": "/ˌfræɡ.menˈteɪ.ʃən/",
+    "part_of_speech": "danh từ",
+    "meaning": "sự phân mảnh, cắt nhỏ gói dữ liệu trên đường truyền",
+    "example": "TCP stream fragmentation requires looping recv until all bytes arrive."
+  },
+  "handshake": {
+    "word": "handshake",
+    "phonetic": "/ˈhænd.ʃeɪk/",
+    "part_of_speech": "danh từ",
+    "meaning": "quá trình bắt tay thiết lập kết nối (như bắt tay 3 bước TCP)",
+    "example": "TCP performs a three-way handshake before exchanging data."
+  },
+  "latency": {
+    "word": "latency",
+    "phonetic": "/ˈleɪ.tən.si/",
+    "part_of_speech": "danh từ",
+    "meaning": "độ trễ truyền thông tin từ nguồn tới đích",
+    "example": "Lowering network latency makes interactive apps feel instant."
+  },
+  "packet": {
+    "word": "packet",
+    "phonetic": "/ˈpæk.ɪt/",
+    "part_of_speech": "danh từ",
+    "meaning": "gói tin ở tầng mạng (IP)",
+    "example": "Routers forward IP packets toward the destination subnet."
+  },
+  "payload": {
+    "word": "payload",
+    "phonetic": "/ˈpeɪ.ləʊd/",
+    "part_of_speech": "danh từ",
+    "meaning": "phần dữ liệu thực chất mang theo sau phần tiêu đề (header)",
+    "example": "The 4-byte header specifies the exact byte length of the JSON payload."
+  },
+  "protocol": {
+    "word": "protocol",
+    "phonetic": "/ˈprəʊ.tə.kɒl/",
+    "part_of_speech": "danh từ",
+    "meaning": "giao thức truyền thông quy định khuôn dạng và thứ tự thông điệp",
+    "example": "HTTP and DNS are classic application-layer protocols."
+  },
+  "server": {
+    "word": "server",
+    "phonetic": "/ˈsɜː.vər/",
+    "part_of_speech": "danh từ",
+    "meaning": "máy chủ lắng nghe và phục vụ các yêu cầu từ máy khách",
+    "example": "The server binds to a TCP port and accepts incoming connections."
+  },
+  "socket": {
+    "word": "socket",
+    "phonetic": "/ˈsɒk.ɪt/",
+    "part_of_speech": "danh từ",
+    "meaning": "điểm đầu cuối (ổ cắm) giao tiếp giữa tiến trình ứng dụng và tầng giao vận",
+    "example": "A socket endpoint is identified by an IP address and a port number."
+  },
+  "timeout": {
+    "word": "timeout",
+    "phonetic": "/ˈtaɪm.aʊt/",
+    "part_of_speech": "danh từ",
+    "meaning": "hết thời gian chờ phản hồi hoặc đọc dữ liệu",
+    "example": "Setting a socket timeout prevents worker threads from hanging forever."
+  }
+}

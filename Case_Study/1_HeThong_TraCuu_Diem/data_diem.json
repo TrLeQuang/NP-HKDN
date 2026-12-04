@@ -1,0 +1,374 @@
+{
+  "metadata": {
+    "truong": "Trường Đại học Công nghệ Thông tin & Truyền thông",
+    "nam_hoc_cap_nhat": "2025-2026",
+    "he_dao_tao": "Chính quy - Tín chỉ"
+  },
+  "students": {
+    "SV2024001": {
+      "student_id": "SV2024001",
+      "full_name": "Nguyễn Trần Minh Khôi",
+      "date_of_birth": "2004-05-18",
+      "faculty": "Khoa Mạng máy tính và Truyền thông",
+      "major": "An toàn thông tin & Hệ thống mạng phân tán",
+      "class_name": "MMT2024A",
+      "courses": [
+        {
+          "course_code": "IT2010",
+          "course_name": "Mạng máy tính và Truyền số liệu nâng cao (Chương trình chuẩn quốc tế)",
+          "semester": "HK1-2025-2026",
+          "credits": 4,
+          "instructor": "PGS.TS. Hoàng Đức Anh",
+          "scores": {
+            "chuyen_can": 9.5,
+            "giua_ky": 8.8,
+            "cuoi_ky": 9.2,
+            "tong_ket": 9.1
+          },
+          "letter_grade": "A+",
+          "note": "Hoàn thành xuất sắc đồ án thiết kế giao thức tầng ứng dụng dùng Length-Prefixed Framing trên Socket TCP và phân tích bảo mật TLS."
+        },
+        {
+          "course_code": "IT2025",
+          "course_name": "Kiến trúc máy tính, Hệ điều hành và Lập trình đồng thời đa luồng",
+          "semester": "HK1-2025-2026",
+          "credits": 3,
+          "instructor": "TS. Nguyễn Thị Lan Phương",
+          "scores": {
+            "chuyen_can": 9.0,
+            "giua_ky": 8.5,
+            "cuoi_ky": 8.7,
+            "tong_ket": 8.7
+          },
+          "letter_grade": "A",
+          "note": "Thực hành tốt bài tập đồng bộ hóa luồng bằng Mutex, Semaphore và quản lý bộ nhớ ảo trong nhân hệ điều hành."
+        },
+        {
+          "course_code": "IT2032",
+          "course_name": "Cấu trúc dữ liệu, Giải thuật nâng cao và Phân tích độ phức tạp tính toán",
+          "semester": "HK1-2025-2026",
+          "credits": 4,
+          "instructor": "ThS. Trần Quốc Bảo",
+          "scores": {
+            "chuyen_can": 10.0,
+            "giua_ky": 9.0,
+            "cuoi_ky": 9.4,
+            "tong_ket": 9.4
+          },
+          "letter_grade": "A+",
+          "note": "Đạt điểm tối đa phần cây cân bằng AVL, đồ thị tìm đường đi ngắn nhất Dijkstra và thuật toán quy hoạch động."
+        },
+        {
+          "course_code": "IT2048",
+          "course_name": "Cơ sở dữ liệu quan hệ, Tối ưu hóa truy vấn SQL và Hệ thống lưu trữ phân tán",
+          "semester": "HK1-2025-2026",
+          "credits": 3,
+          "instructor": "TS. Lê Văn Hùng",
+          "scores": {
+            "chuyen_can": 9.0,
+            "giua_ky": 8.0,
+            "cuoi_ky": 8.5,
+            "tong_ket": 8.4
+          },
+          "letter_grade": "B+",
+          "note": "Thiết kế chuẩn hóa lược đồ đạt BCNF, cài đặt chỉ mục B-Tree và xử lý giao dịch ACID chống tranh chấp dữ liệu."
+        },
+        {
+          "course_code": "IT2051",
+          "course_name": "An toàn thông tin mạng, Mật mã học ứng dụng và Giao thức xác thực khóa công khai",
+          "semester": "HK1-2025-2026",
+          "credits": 3,
+          "instructor": "PGS.TS. Phạm Văn Cường",
+          "scores": {
+            "chuyen_can": 9.5,
+            "giua_ky": 9.2,
+            "cuoi_ky": 9.0,
+            "tong_ket": 9.1
+          },
+          "letter_grade": "A+",
+          "note": "Triển khai đúng quy trình trao đổi khóa Diffie-Hellman, chữ ký số RSA/ECDSA và kiểm thử lỗ hổng tràn bộ đệm."
+        },
+        {
+          "course_code": "IT2066",
+          "course_name": "Lập trình hướng đối tượng và Thiết kế mẫu kiến trúc phần mềm doanh nghiệp",
+          "semester": "HK2-2024-2025",
+          "credits": 3,
+          "instructor": "ThS. Vũ Thị Ngọc Mai",
+          "scores": {
+            "chuyen_can": 9.0,
+            "giua_ky": 8.4,
+            "cuoi_ky": 8.8,
+            "tong_ket": 8.7
+          },
+          "letter_grade": "A",
+          "note": "Áp dụng thành thạo các nguyên lý SOLID và bộ mẫu thiết kế Strategy, Observer, Factory trong dự án thực tế."
+        },
+        {
+          "course_code": "IT2074",
+          "course_name": "Toán rời rạc, Lý thuyết đồ thị ứng dụng và Đại số tuyến tính cho Khoa học dữ liệu",
+          "semester": "HK2-2024-2025",
+          "credits": 3,
+          "instructor": "TS. Đỗ Minh Tuấn",
+          "scores": {
+            "chuyen_can": 8.5,
+            "giua_ky": 8.2,
+            "cuoi_ky": 8.6,
+            "tong_ket": 8.5
+          },
+          "letter_grade": "A",
+          "note": "Nắm vững lý thuyết đồng dư, số nguyên tố lớn phục vụ mật mã học và phân rã ma trận SVD."
+        },
+        {
+          "course_code": "IT2089",
+          "course_name": "Phát triển ứng dụng Web hiện đại, Kiến trúc RESTful API và Triển khai dịch vụ đám mây",
+          "semester": "HK2-2024-2025",
+          "credits": 4,
+          "instructor": "ThS. Bùi Quang Huy",
+          "scores": {
+            "chuyen_can": 9.5,
+            "giua_ky": 8.9,
+            "cuoi_ky": 9.1,
+            "tong_ket": 9.1
+          },
+          "letter_grade": "A+",
+          "note": "Xây dựng hoàn chỉnh hệ thống tra cứu tài nguyên hỗ trợ UTF-8, phân trang, kiểm thử tự động và giám sát nhật ký truy cập."
+        },
+        {
+          "course_code": "FL1012",
+          "course_name": "Tiếng Anh chuyên ngành Công nghệ Thông tin, Kỹ năng viết đặc tả kỹ thuật và Thuyết trình",
+          "semester": "HK2-2024-2025",
+          "credits": 2,
+          "instructor": "ThS. Nguyễn Hoàng Yến",
+          "scores": {
+            "chuyen_can": 9.0,
+            "giua_ky": 8.5,
+            "cuoi_ky": 8.8,
+            "tong_ket": 8.7
+          },
+          "letter_grade": "A",
+          "note": "Trình bày lưu loát tài liệu RFC, đặc tả giao thức truyền thông và báo cáo đánh giá hệ thống bằng tiếng Anh."
+        },
+        {
+          "course_code": "IT2093",
+          "course_name": "Hệ thống phân tán, Đồng bộ thời gian logic và Cơ chế chịu lỗi trong cụm máy chủ",
+          "semester": "HK1-2025-2026",
+          "credits": 3,
+          "instructor": "TS. Trịnh Hải Đăng",
+          "scores": {
+            "chuyen_can": 9.5,
+            "giua_ky": 8.7,
+            "cuoi_ky": 9.0,
+            "tong_ket": 9.0
+          },
+          "letter_grade": "A+",
+          "note": "Mô phỏng thành công thuật toán đồng thuận Raft, đồng hồ vector Lamport và cơ chế sao lưu nhật ký chống mất gói."
+        }
+      ]
+    },
+    "SV2024002": {
+      "student_id": "SV2024002",
+      "full_name": "Phạm Thị Ngọc Ánh",
+      "date_of_birth": "2004-11-03",
+      "faculty": "Khoa Công nghệ Phần mềm",
+      "major": "Kỹ thuật Phần mềm và Đảm bảo chất lượng",
+      "class_name": "KTPM2024B",
+      "courses": [
+        {
+          "course_code": "IT2010",
+          "course_name": "Mạng máy tính và Truyền số liệu nâng cao (Chương trình chuẩn quốc tế)",
+          "semester": "HK1-2025-2026",
+          "credits": 4,
+          "instructor": "PGS.TS. Hoàng Đức Anh",
+          "scores": {
+            "chuyen_can": 9.0,
+            "giua_ky": 8.2,
+            "cuoi_ky": 8.5,
+            "tong_ket": 8.5
+          },
+          "letter_grade": "A",
+          "note": "Thiết kế bộ ca kiểm thử phát hiện tốt lỗi dính gói và phân mảnh luồng TCP."
+        },
+        {
+          "course_code": "SE3011",
+          "course_name": "Kiểm thử phần mềm tự động, Phân tích tĩnh mã nguồn và Đảm bảo chất lượng hệ thống",
+          "semester": "HK1-2025-2026",
+          "credits": 3,
+          "instructor": "TS. Võ Thanh Tùng",
+          "scores": {
+            "chuyen_can": 10.0,
+            "giua_ky": 9.3,
+            "cuoi_ky": 9.5,
+            "tong_ket": 9.5
+          },
+          "letter_grade": "A+",
+          "note": "Đạt độ phủ kiểm thử đơn vị và kiểm thử tích hợp trên 95%, phát hiện nhiều ca biên UTF-8."
+        },
+        {
+          "course_code": "SE3022",
+          "course_name": "Quản lý dự án phần mềm theo phương pháp Agile/Scrum và Quy trình tích hợp liên tục",
+          "semester": "HK2-2024-2025",
+          "credits": 3,
+          "instructor": "ThS. Nguyễn Hồng Nhung",
+          "scores": {
+            "chuyen_can": 9.0,
+            "giua_ky": 8.5,
+            "cuoi_ky": 8.4,
+            "tong_ket": 8.5
+          },
+          "letter_grade": "A",
+          "note": "Điều phối nhóm hiệu quả, hoàn thành đúng hạn toàn bộ tài liệu đặc tả và nhật ký rà soát mã."
+        },
+        {
+          "course_code": "IT2048",
+          "course_name": "Cơ sở dữ liệu quan hệ, Tối ưu hóa truy vấn SQL và Hệ thống lưu trữ phân tán",
+          "semester": "HK2-2024-2025",
+          "credits": 3,
+          "instructor": "TS. Lê Văn Hùng",
+          "scores": {
+            "chuyen_can": 8.5,
+            "giua_ky": 7.8,
+            "cuoi_ky": 8.1,
+            "tong_ket": 8.1
+          },
+          "letter_grade": "B+",
+          "note": "Hoàn thành bài tập lớn quản lý dữ liệu đa bảng và sao lưu phục hồi."
+        }
+      ]
+    },
+    "SV2024003": {
+      "student_id": "SV2024003",
+      "full_name": "Lê Hoàng Bảo Trân",
+      "date_of_birth": "2004-02-24",
+      "faculty": "Khoa Khoa học Máy tính",
+      "major": "Trí tuệ nhân tạo và Học máy",
+      "class_name": "KHMT2024A",
+      "courses": [
+        {
+          "course_code": "IT2010",
+          "course_name": "Mạng máy tính và Truyền số liệu nâng cao (Chương trình chuẩn quốc tế)",
+          "semester": "HK1-2025-2026",
+          "credits": 4,
+          "instructor": "PGS.TS. Hoàng Đức Anh",
+          "scores": {
+            "chuyen_can": 8.5,
+            "giua_ky": 7.5,
+            "cuoi_ky": 7.9,
+            "tong_ket": 7.9
+          },
+          "letter_grade": "B",
+          "note": "Cần chú ý hơn ở phần xử lý ngoại lệ mất kết nối đột ngột giữa khung truyền."
+        },
+        {
+          "course_code": "AI3010",
+          "course_name": "Học máy thống kê, Mạng nơ-ron sâu và Xử lý ngôn ngữ tự nhiên tiếng Việt",
+          "semester": "HK1-2025-2026",
+          "credits": 4,
+          "instructor": "PGS.TS. Đinh Quang Vinh",
+          "scores": {
+            "chuyen_can": 9.5,
+            "giua_ky": 9.0,
+            "cuoi_ky": 9.3,
+            "tong_ket": 9.2
+          },
+          "letter_grade": "A+",
+          "note": "Xây dựng mô hình phân loại văn bản tiếng Việt có dấu đạt F1-score 94.2%."
+        },
+        {
+          "course_code": "IT2032",
+          "course_name": "Cấu trúc dữ liệu, Giải thuật nâng cao và Phân tích độ phức tạp tính toán",
+          "semester": "HK2-2024-2025",
+          "credits": 4,
+          "instructor": "ThS. Trần Quốc Bảo",
+          "scores": {
+            "chuyen_can": 9.0,
+            "giua_ky": 8.6,
+            "cuoi_ky": 8.9,
+            "tong_ket": 8.8
+          },
+          "letter_grade": "A",
+          "note": "Cài đặt thuật toán tối ưu tốt về thời gian chạy và bộ nhớ."
+        }
+      ]
+    },
+    "SV2024004": {
+      "student_id": "SV2024004",
+      "full_name": "Đặng Vũ Quốc Khánh",
+      "date_of_birth": "2004-09-02",
+      "faculty": "Khoa Hệ thống Thông tin",
+      "major": "Thương mại điện tử và Phân tích dữ liệu",
+      "class_name": "HTTT2024C",
+      "courses": [
+        {
+          "course_code": "IT2010",
+          "course_name": "Mạng máy tính và Truyền số liệu nâng cao (Chương trình chuẩn quốc tế)",
+          "semester": "HK1-2025-2026",
+          "credits": 4,
+          "instructor": "PGS.TS. Hoàng Đức Anh",
+          "scores": {
+            "chuyen_can": 8.0,
+            "giua_ky": 6.8,
+            "cuoi_ky": 7.2,
+            "tong_ket": 7.2
+          },
+          "letter_grade": "B",
+          "note": "Đạt yêu cầu chuẩn đầu ra về lập trình Socket TCP và phân tích gói tin Wireshark."
+        },
+        {
+          "course_code": "IS3045",
+          "course_name": "Kho dữ liệu doanh nghiệp, Khai phá dữ liệu lớn và Trực quan hóa thông tin",
+          "semester": "HK1-2025-2026",
+          "credits": 3,
+          "instructor": "TS. Ngô Thị Thu Hà",
+          "scores": {
+            "chuyen_can": 9.0,
+            "giua_ky": 8.1,
+            "cuoi_ky": 8.3,
+            "tong_ket": 8.3
+          },
+          "letter_grade": "B+",
+          "note": "Xây dựng quy trình ETL xử lý dữ liệu JSON tiếng Việt chính xác."
+        }
+      ]
+    },
+    "SV2024005": {
+      "student_id": "SV2024005",
+      "full_name": "Vũ Thị Phương Thảo",
+      "date_of_birth": "2004-12-15",
+      "faculty": "Khoa Mạng máy tính và Truyền thông",
+      "major": "Mạng máy tính và Điện toán đám mây",
+      "class_name": "MMT2024A",
+      "courses": [
+        {
+          "course_code": "IT2010",
+          "course_name": "Mạng máy tính và Truyền số liệu nâng cao (Chương trình chuẩn quốc tế)",
+          "semester": "HK1-2025-2026",
+          "credits": 4,
+          "instructor": "PGS.TS. Hoàng Đức Anh",
+          "scores": {
+            "chuyen_can": 9.5,
+            "giua_ky": 8.9,
+            "cuoi_ky": 9.0,
+            "tong_ket": 9.0
+          },
+          "letter_grade": "A+",
+          "note": "Tham gia phản biện xuất sắc phần thiết kế cơ chế chống DoS bằng giới hạn kích thước khung."
+        },
+        {
+          "course_code": "CN3018",
+          "course_name": "Ảo hóa hạ tầng mạng, Công nghệ Docker/Kubernetes và Điều phối dịch vụ đám mây",
+          "semester": "HK1-2025-2026",
+          "credits": 3,
+          "instructor": "TS. Lý Hoàng Nam",
+          "scores": {
+            "chuyen_can": 9.0,
+            "giua_ky": 8.6,
+            "cuoi_ky": 8.8,
+            "tong_ket": 8.8
+          },
+          "letter_grade": "A",
+          "note": "Triển khai cụm dịch vụ đa container có kiểm tra sức khỏe tự động."
+        }
+      ]
+    }
+  }
+}
